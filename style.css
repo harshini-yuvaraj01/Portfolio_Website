@@ -1,3 +1,4 @@
+
 /* Portfolio contents and structures */
 
 /* =========================================
@@ -228,6 +229,30 @@ img {
     border-radius: 5px;
 }
 
+/* Contact navigation CTA */
+.nav-contact {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 17px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: var(--gradient);
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.nav-contact:hover {
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(139, 92, 246, 0.25);
+}
+
+.nav-contact.active::after {
+    display: none;
+}
+
 .menu-toggle {
     display: none;
     background: none;
@@ -341,6 +366,23 @@ img {
     transform: translateY(-3px);
 }
 
+/* Resume Button */
+.btn-resume {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    background: transparent;
+    border: 1px solid #8B5CF6;
+    color: #FFFFFF;
+}
+
+.btn-resume:hover {
+    background: rgba(139, 92, 246, 0.12);
+    box-shadow: 0 8px 22px rgba(139, 92, 246, 0.25);
+    transform: translateY(-2px);
+}
+
 
 /* =========================================
    8. SOCIAL LINKS
@@ -351,16 +393,41 @@ img {
     gap: 25px;
 }
 
-.social-links a,
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #A78BFA;
+    transition: var(--transition);
+}
+
+.social-links a:hover {
+    color: #C4B5FD;
+    transform: translateY(-2px);
+}
+
 .contact-links a {
     color: var(--text-secondary);
     font-size: 0.9rem;
     transition: var(--transition);
 }
 
-.social-links a:hover,
 .contact-links a:hover {
     color: var(--accent-cyan);
+}
+
+/* Font Awesome Social & Contact Icons */
+
+.social-links i,
+.contact-links i {
+    color: #A78BFA;
+    font-size: 1.1rem;
+    transition: var(--transition);
+}
+
+.social-links a:hover i,
+.contact-links a:hover i {
+    color: #C4B5FD;
 }
 
 
